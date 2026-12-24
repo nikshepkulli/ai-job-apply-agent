@@ -1,0 +1,9 @@
+company,role,date,status,via,link,notes,next
+Acme Robotics,Forward Deployed Engineer,2026-12-01,interview,Company site (Ashby),https://example.com/jobs/1,Found via LinkedIn; applied on company site with current resume,Pick a slot for the first call
+Northwind Commerce,AI Agent Engineer,2026-12-02,assessment,Company site (Greenhouse),https://example.com/jobs/2,Posting states visa sponsorship and relocation,Finish take-home by Dec 9
+Globex Fintech,Senior Backend Engineer (GenAI),2026-12-03,applied,Naukri quick apply,https://example.com/jobs/3,Chatbot asked years of Python and notice period; answered from bank,
+Initech,Engineering Manager,2026-12-03,left for candidate,Company site (Workday),https://example.com/jobs/4,Workday sign-in required; form not started,Sign in and submit
+Umbrella Labs,Applied AI Engineer,2026-12-04,left for candidate,LinkedIn Easy Apply,https://example.com/jobs/5,Filled all pages; privacy-consent box is the candidate's to tick,Tick consent and submit
+Hooli,Staff AI Engineer,2026-12-04,skipped,LinkedIn,https://example.com/jobs/6,Asks 12+ years,
+Stark Logistics,AI Automation Engineer,2026-12-05,skipped,Job board,https://example.com/jobs/7,Unanswered question: years of a framework not in the answer bank,Decide whether to add an answer
+Wayne Analytics,Tech Lead - Platform,2026-11-20,closed,Company site (Lever),https://example.com/jobs/8,Rejection email received,

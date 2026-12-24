@@ -1,0 +1,11 @@
+# Copy to profile.yaml and fill in. Never commit the filled file.
+name: "Jane Doe"
+summary: "8 yrs backend/full-stack; ex-CTO at a startup; M.S. Computer Science"
+home_city: "Bengaluru"
+home_country: "India"
+email: "jane@example.com"
+phone: "+00 00000 00000"
+linkedin: "https://www.linkedin.com/in/example/"
+github: "https://github.com/example"
+website: "https://example.com"
+resume_file: "drive:Resume_2026-12.pdf"

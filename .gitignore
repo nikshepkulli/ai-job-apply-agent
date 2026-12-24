@@ -1,0 +1,6 @@
+config/profile.yaml
+config/answer-bank.yaml
+config/rules.yaml
+prompts/*.filled.md
+*.pdf
+.env

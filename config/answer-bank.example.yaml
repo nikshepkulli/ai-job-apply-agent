@@ -1,0 +1,25 @@
+# Copy to answer-bank.yaml. The agent answers ONLY what is listed here.
+experience_years:   # fake example values
+  total: 7
+  backend: 7
+  python: 5
+  react: 3
+  aws: 4
+  gcp: 1
+  azure: 2
+  genai_llm: 2
+  agentic_ai: 1
+  tech_leadership: 2
+education_highest: "Master's"
+notice_period_days: 0
+current_location: "Bengaluru"
+english_level: "C1"
+work_authorization:
+  home_country: "Authorized, no sponsorship needed"
+  abroad: "Requires sponsorship"
+salary:            # fake example values
+  current_number: 10
+  current_text: "10 LPA fixed"
+  expected_number: 12
+  expected_text: "11-13 LPA, negotiable"
+unknown_question_policy: "skip if possible, else park and list the question"
